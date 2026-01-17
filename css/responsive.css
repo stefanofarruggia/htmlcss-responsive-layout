@@ -1,0 +1,82 @@
+/* Soluzione qui */
+/* mobile */
+@media screen and (min-width:576px){
+    .social-networks {
+        justify-content: space-around;
+    }
+}
+@media screen and (min-width:576px){
+    .social-networks button {
+        width: 100%;
+    }
+    .presentation img {
+        float: left;
+        margin-right: 20px;
+    }
+}
+/*fine-mobile*/
+/*tablet*/
+@media screen and (min-width:768px){
+    #topbar{
+        justify-content: flex-start;
+    }
+    .recipe-info{
+        padding:40px
+    }
+    .recipe-origin{
+        display: inline;
+    }
+    .recipe-name{
+        font-size: xx-large;
+    }
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap:20px;
+    }
+    .quick-notes li {
+        flex-basis: calc((100% - 40px) / 3);
+        flex-shrink: 0;
+    }
+     .social-networks button {
+        width: 100%;
+    }
+    .ads{
+        display: block;
+    }
+    .presentation img {
+        float: left;
+        margin-right: 20px;
+    }
+}
+/*fine-tablet*/
+/*desktop*/
+@media screen and (min-width:992px){
+    .recipe-name{
+        font-size: 44px;
+    }
+    .quick-notes ul {
+        display: inline;
+    }
+    .recipe-card {
+        display: flex;
+    }
+    .recipe-video{
+        flex-grow: 1;
+    }
+    .recipe-info{
+        padding: 30px;
+    }
+    .social-networks .label{
+        display: inline;
+    }
+    /*footer*/
+    footer{
+        display: flex;
+        justify-content: space-between;
+        text-align: left;
+        align-items: center;
+    }
+}
+/*fine-desktop*/
